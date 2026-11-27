@@ -2,7 +2,7 @@
   <img src="banner.svg" alt="Sinan C. – Business leader who builds AI systems" width="100%">
 </p>
 
-15 years in operations leadership, from the shop floor to global roles. I turn processes into measurable value, and I design and build the digital and AI tools to get there myself.
+Business leader who turns real-world problems into practical AI tools and automations. My projects combine business thinking, hands-on development and a focus on measurable value.
 
 **What I work on**
 
@@ -15,24 +15,22 @@
 
 | Project | What it shows |
 | --- | --- |
-| AI Hub *(coming soon)* | Orchestration of multiple AI agents through a ticket system |
-| Privacy-first TV app *(coming soon)* | A privacy-first TV app for smart TVs and Android devices, built end to end |
 | [Local-first smart home](https://github.com/sinanc-builds/local-first-smart-home) | AI that assists, while automations and safety stay local |
-| [Masters Cut](https://github.com/sinanc-builds/masters-cut) | An offline-first coach for a 7-week cut after 40, with safe recommendations and backups |
+| [Masters Cut](https://github.com/sinanc-builds/masters-cut) | An offline-first planner for a 7-week cut after 40: daily check-ins, training and nutrition plans, progress tracking, local backups |
 | [Home lab](https://github.com/sinanc-builds/homelab) | Infrastructure, encrypted backups and access security |
 | [Project memory](https://github.com/sinanc-builds/project-memory) | A decision log and two-vault knowledge model for working with AI |
 
 ### How I build
 
 1. **Value before technology** – every project starts with the problem and how success is measured.
-2. **Humans approve, agents assist** – nothing that matters changes without a person signing off.
+2. **Humans approve. Agents assist.** – nothing that matters changes without a person signing off.
 3. **Data stays local unless there is a reason** – and secrets never enter a repository.
 4. **Tested before released** – fixed test sets, then release.
 5. **Simple beats clever** – standard tools first, custom code only where it pays.
 
 ### Background
 
-Executive MBA · trained programmer · lecturer in Strategic Management & Quality since 2018
+Executive MBA · trained programmer
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-15202B?style=flat-square&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-15202B?style=flat-square&logo=python&logoColor=white)
