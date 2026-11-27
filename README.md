@@ -32,12 +32,8 @@ Business leader who turns real-world problems into practical AI tools and automa
 
 Executive MBA · trained programmer
 
-![TypeScript](https://img.shields.io/badge/TypeScript-15202B?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-15202B?style=flat-square&logo=python&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-15202B?style=flat-square&logo=nodedotjs&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-15202B?style=flat-square&logo=docker&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-15202B?style=flat-square&logo=n8n&logoColor=white)
-![Home Assistant](https://img.shields.io/badge/Home_Assistant-15202B?style=flat-square&logo=homeassistant&logoColor=white)
-![Microsoft 365](https://img.shields.io/badge/Microsoft_365_%26_Power_Platform-15202B?style=flat-square&logoColor=white)
+<p align="center">
+  <img src="skills.svg" alt="Stack and skills: strategy and value, AI and agents, automation, infrastructure" width="100%">
+</p>
 
 Private projects, built in my own time · Based in Switzerland

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="1280" height="640" fill="#15202B"/><rect y="632" width="1280" height="8" fill="#C8102E"/>
+<text x="60" y="62" fill="#C8102E" font-size="15" font-weight="700" letter-spacing="3">STACK &amp; SKILLS</text>
+<text x="60" y="98" fill="#FFFFFF" font-size="30" font-weight="700">Business first, then the tools that deliver it</text>
+<rect x="60" y="130" width="275" height="300" rx="10" fill="#1E2C3A" stroke="#3B4D60"/><rect x="60" y="130" width="275" height="4" fill="#C8102E"/>
+<text x="82" y="170" fill="#C8102E" font-size="13" font-weight="700" letter-spacing="2">STRATEGY &amp; VALUE</text>
+<rect x="82" y="192" width="195" height="32" rx="16" fill="#15202B" stroke="#3B4D60"/><circle cx="98" cy="208" r="3.5" fill="#C8102E"/><text x="110" y="213" fill="#FFFFFF" font-size="15">Value cases &amp; KPIs</text>
+<rect x="82" y="236" width="203" height="32" rx="16" fill="#15202B" stroke="#3B4D60"/><circle cx="98" cy="252" r="3.5" fill="#C8102E"/><text x="110" y="257" fill="#FFFFFF" font-size="15">Process diagnostics</text>
+<rect x="82" y="280" width="135" height="32" rx="16" fill="#15202B" stroke="#3B4D60"/><circle cx="98" cy="296" r="3.5" fill="#C8102E"/><text x="110" y="301" fill="#FFFFFF" font-size="15">Lean &amp; OpEx</text>
+<rect x="82" y="324" width="212" height="32" rx="16" fill="#15202B" stroke="#3B4D60"/><circle cx="98" cy="340" r="3.5" fill="#C8102E"/><text x="110" y="345" fill="#FFFFFF" font-size="15">Portfolio governance</text>
+<rect x="82" y="368" width="229" height="32" rx="16" fill="#15202B" stroke="#3B4D60"/><circle cx="98" cy="384" r="3.5" fill="#C8102E"/><text x="110" y="389" fill="#FFFFFF" font-size="15">Regulated environments</text>
+<rect x="355" y="130" width="275" height="300" rx="10" fill="#1E2C3A" stroke="#3B4D60"/><rect x="355" y="130" width="275" height="4" fill="#C8102E"/>
+<text x="377" y="170" fill="#C8102E" font-size="13" font-weight="700" letter-spacing="2">AI &amp; AGENTS</text>
+<rect x="377" y="192" width="231" height="32" rx="16" fill="#15202B" stroke="#3B4D60"/><circle cx="393" cy="208" r="3.5" fill="#C8102E"/><text x="405" y="213" fill="#FFFFFF" font-size="15">Multi-model orchestration</text>
+<rect x="377" y="236" width="221" height="32" rx="16" fill="#15202B" stroke="#3B4D60"/><circle cx="393" cy="252" r="3.5" fill="#C8102E"/><text x="405" y="257" fill="#FFFFFF" font-size="15">Claude · GPT · Gemini</text>
+<rect x="377" y="280" width="203" height="32" rx="16" fill="#15202B" stroke="#3B4D60"/><circle cx="393" cy="296" r="3.5" fill="#C8102E"/><text x="405" y="301" fill="#FFFFFF" font-size="15">Local LLMs (Ollama)</text>
+<rect x="377" y="324" width="178" height="32" rx="16" fill="#15202B" stroke="#3B4D60"/><circle cx="393" cy="340" r="3.5" fill="#C8102E"/><text x="405" y="345" fill="#FFFFFF" font-size="15">MCP integrations</text>
+<rect x="377" y="368" width="231" height="32" rx="16" fill="#15202B" stroke="#3B4D60"/><circle cx="393" cy="384" r="3.5" fill="#C8102E"/><text x="405" y="389" fill="#FFFFFF" font-size="15">Image &amp; video (ComfyUI)</text>
+<rect x="650" y="130" width="275" height="300" rx="10" fill="#1E2C3A" stroke="#3B4D60"/><rect x="650" y="130" width="275" height="4" fill="#C8102E"/>
+<text x="672" y="170" fill="#C8102E" font-size="13" font-weight="700" letter-spacing="2">AUTOMATION</text>
+<rect x="672" y="192" width="152" height="32" rx="16" fill="#15202B" stroke="#3B4D60"/><circle cx="688" cy="208" r="3.5" fill="#C8102E"/><text x="700" y="213" fill="#FFFFFF" font-size="15">n8n workflows</text>
+<rect x="672" y="236" width="212" height="32" rx="16" fill="#15202B" stroke="#3B4D60"/><circle cx="688" cy="252" r="3.5" fill="#C8102E"/><text x="700" y="257" fill="#FFFFFF" font-size="15">TypeScript · Node.js</text>
+<rect x="672" y="280" width="92" height="32" rx="16" fill="#15202B" stroke="#3B4D60"/><circle cx="688" cy="296" r="3.5" fill="#C8102E"/><text x="700" y="301" fill="#FFFFFF" font-size="15">Python</text>
+<rect x="672" y="324" width="169" height="32" rx="16" fill="#15202B" stroke="#3B4D60"/><circle cx="688" cy="340" r="3.5" fill="#C8102E"/><text x="700" y="345" fill="#FFFFFF" font-size="15">APIs &amp; webhooks</text>
+<rect x="672" y="368" width="160" height="32" rx="16" fill="#15202B" stroke="#3B4D60"/><circle cx="688" cy="384" r="3.5" fill="#C8102E"/><text x="700" y="389" fill="#FFFFFF" font-size="15">Power Platform</text>
+<rect x="945" y="130" width="275" height="300" rx="10" fill="#1E2C3A" stroke="#3B4D60"/><rect x="945" y="130" width="275" height="4" fill="#C8102E"/>
+<text x="967" y="170" fill="#C8102E" font-size="13" font-weight="700" letter-spacing="2">INFRASTRUCTURE</text>
+<rect x="967" y="192" width="169" height="32" rx="16" fill="#15202B" stroke="#3B4D60"/><circle cx="983" cy="208" r="3.5" fill="#C8102E"/><text x="995" y="213" fill="#FFFFFF" font-size="15">Docker · Unraid</text>
+<rect x="967" y="236" width="160" height="32" rx="16" fill="#15202B" stroke="#3B4D60"/><circle cx="983" cy="252" r="3.5" fill="#C8102E"/><text x="995" y="257" fill="#FFFFFF" font-size="15">Tailscale mesh</text>
+<rect x="967" y="280" width="186" height="32" rx="16" fill="#15202B" stroke="#3B4D60"/><circle cx="983" cy="296" r="3.5" fill="#C8102E"/><text x="995" y="301" fill="#FFFFFF" font-size="15">Cloudflare Tunnel</text>
+<rect x="967" y="324" width="143" height="32" rx="16" fill="#15202B" stroke="#3B4D60"/><circle cx="983" cy="340" r="3.5" fill="#C8102E"/><text x="995" y="345" fill="#FFFFFF" font-size="15">Git &amp; GitHub</text>
+<rect x="967" y="368" width="186" height="32" rx="16" fill="#15202B" stroke="#3B4D60"/><circle cx="983" cy="384" r="3.5" fill="#C8102E"/><text x="995" y="389" fill="#FFFFFF" font-size="15">Encrypted backups</text>
+<line x1="100" y1="530" x2="1180" y2="530" stroke="#3B4D60" stroke-width="2" stroke-dasharray="6 6"/>
+<circle cx="100" cy="530" r="16" fill="#15202B" stroke="#9FB3C8" stroke-width="2.5"/><circle cx="100" cy="530" r="6" fill="#9FB3C8"/>
+<text x="100" y="576" text-anchor="middle" fill="#9FB3C8" font-size="15" font-weight="700" letter-spacing="3">PROBLEM</text>
+<circle cx="370" cy="530" r="16" fill="#15202B" stroke="#9FB3C8" stroke-width="2.5"/><circle cx="370" cy="530" r="6" fill="#9FB3C8"/>
+<text x="370" y="576" text-anchor="middle" fill="#9FB3C8" font-size="15" font-weight="700" letter-spacing="3">PROCESS</text>
+<circle cx="640" cy="530" r="16" fill="#15202B" stroke="#9FB3C8" stroke-width="2.5"/><circle cx="640" cy="530" r="6" fill="#9FB3C8"/>
+<text x="640" y="576" text-anchor="middle" fill="#9FB3C8" font-size="15" font-weight="700" letter-spacing="3">SYSTEM</text>
+<circle cx="910" cy="530" r="16" fill="#15202B" stroke="#9FB3C8" stroke-width="2.5"/><circle cx="910" cy="530" r="6" fill="#9FB3C8"/>
+<text x="910" y="576" text-anchor="middle" fill="#9FB3C8" font-size="15" font-weight="700" letter-spacing="3">AI</text>
+<circle cx="1180" cy="530" r="16" fill="#15202B" stroke="#C8102E" stroke-width="2.5"/><circle cx="1180" cy="530" r="6" fill="#C8102E"/>
+<text x="1180" y="576" text-anchor="middle" fill="#FFFFFF" font-size="15" font-weight="700" letter-spacing="3">VALUE</text>
+</svg>
