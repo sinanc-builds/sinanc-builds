@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Sinan C. – Business leader who builds AI systems">
+  <rect width="1280" height="320" fill="#15202B"/>
+  <rect x="72" y="76" width="48" height="4" fill="#C8102E"/>
+  <text x="72" y="118" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="3" fill="#FF8A9B">SINAN C.</text>
+  <text x="72" y="176" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="42" font-weight="600" fill="#F7F6F2">Business leader who builds AI systems</text>
+  <text x="72" y="222" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="22" fill="#BFC8D4">Agentic AI · Automation · Local-first platforms · Value before technology</text>
+  <g transform="translate(50,0)"><g stroke="#3A4A5C" stroke-width="1.5">
+    <line x1="1040" y1="160" x2="960" y2="90"/>
+    <line x1="1040" y1="160" x2="1130" y2="84"/>
+    <line x1="1040" y1="160" x2="1180" y2="176"/>
+    <line x1="1040" y1="160" x2="1110" y2="250"/>
+    <line x1="1040" y1="160" x2="970" y2="238"/>
+    <line x1="960" y1="90" x2="1130" y2="84"/>
+    <line x1="1180" y1="176" x2="1110" y2="250"/>
+  </g>
+  <g fill="#15202B" stroke="#8A94A6" stroke-width="2">
+    <circle cx="960" cy="90" r="11"/>
+    <circle cx="1130" cy="84" r="11"/>
+    <circle cx="1180" cy="176" r="11"/>
+    <circle cx="1110" cy="250" r="11"/>
+    <circle cx="970" cy="238" r="11"/>
+  </g>
+  <circle cx="1040" cy="160" r="22" fill="#C8102E" fill-opacity="0.18" stroke="#C8102E" stroke-width="2.5"/>
+  <circle cx="1040" cy="160" r="7" fill="#C8102E"/></g>
+  <rect x="0" y="316" width="1280" height="4" fill="#C8102E"/>
+</svg>
