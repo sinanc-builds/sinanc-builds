@@ -2,8 +2,6 @@
   <img src="banner.svg" alt="Sinan C. – Business leader who builds AI systems" width="100%">
 </p>
 
-### Business leader who builds AI systems
-
 15 years in operations leadership, from the shop floor to global roles. I turn processes into measurable value, and I design and build the digital and AI tools to get there myself.
 
 **What I work on**
@@ -17,8 +15,8 @@
 
 | Project | What it shows |
 | --- | --- |
-| [AI Hub](#) | Orchestration of multiple AI agents through a ticket system |
-| [Ultimate TV](#) | A privacy-first TV app for smart TVs and Android devices, built end to end |
+| AI Hub *(coming soon)* | Orchestration of multiple AI agents through a ticket system |
+| Privacy-first TV app *(coming soon)* | A privacy-first TV app for smart TVs and Android devices, built end to end |
 | [Local-first smart home](https://github.com/sinanc-builds/local-first-smart-home) | AI that assists, while automations and safety stay local |
 | [Masters Cut](https://github.com/sinanc-builds/masters-cut) | An offline-first coach for a 7-week cut after 40, with safe recommendations and backups |
 | [Home lab](https://github.com/sinanc-builds/homelab) | Infrastructure, encrypted backups and access security |
