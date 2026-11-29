@@ -17,7 +17,9 @@ Business leader who turns real-world problems into practical AI tools and automa
 | --- | --- |
 | [Personal AI platform](https://github.com/sinanc-builds/personal-ai-platform) | One orchestrator, six models with defined roles, data classes, local compute, no inbound port forwarding |
 | [Local-first smart home](https://github.com/sinanc-builds/local-first-smart-home) | AI that assists, while automations and safety stay local |
-| [Masters Cut](https://github.com/sinanc-builds/masters-cut) | An offline-first planner for a 7-week cut after 40: daily check-ins, training and nutrition plans, progress tracking, local backups |
+| [Convoy](https://github.com/sinanc-builds/convoy) | Installable community app for sports car owners: React, TypeScript, Supabase with row-level security · [live demo](https://sinanc-builds.github.io/convoy/) |
+| [SIGNAL](https://github.com/sinanc-builds/signal-backtester) | Weighted multi-indicator signal with a cost-aware backtest, no look-ahead · [live demo](https://sinanc-builds.github.io/signal-backtester/) |
+| [Masters Cut](https://github.com/sinanc-builds/masters-cut) | An offline-first planner for a 7-week cut after 40: daily check-ins, training and nutrition plans, progress tracking, local backups · [live demo](https://sinanc-builds.github.io/masters-cut/) |
 | [Project memory](https://github.com/sinanc-builds/project-memory) | A decision log and two-vault knowledge model for working with AI |
 
 ### How I build
